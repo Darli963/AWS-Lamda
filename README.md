@@ -28,13 +28,13 @@ Verificar que funciona: `aws sts get-caller-identity`
 
 ## Paso 3 — Desplegar entornos
 
-### 🟡 DEV
+###  DEV
 `cd envs/dev` → `terraform init` → `terraform apply`
 
-### 🔵 QA
+###  QA
 `cd envs/qa` → `terraform init` → `terraform apply`
 
-### 🟢 PROD
+###  PROD
 `cd envs/prod` → `terraform init` → `terraform apply`
 
 > Terraform pedirá confirmación, escribe `yes` y presiona Enter.
