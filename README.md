@@ -1,8 +1,3 @@
-Pipeline serverless de carga y procesamiento de imágenes en AWS desplegado con Terraform.
-
-![Terraform](https://img.shields.io/badge/Terraform-1.3+-7B42BC?logo=terraform)
-![AWS](https://img.shields.io/badge/AWS-Lambda-FF9900?logo=amazonaws)
-![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=nodedotjs)
 
 ---
 
