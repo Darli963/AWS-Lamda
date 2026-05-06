@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terraform.lock.hcl
+
+# Node
+node_modules/
+npm-debug.log
+
+# Diagrama
+diagrama/
+
+# OS
+.DS_Store
